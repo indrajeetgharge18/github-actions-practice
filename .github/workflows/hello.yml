@@ -2,21 +2,12 @@
 #Should Have Name
 name: Hello
 
-on:
- workflow_dispatch: 
- 
-# Jobs
-#Should be inside the workflow
+on: 
+  workflow_dispatch: 
 
-jobs: 
- say-hello:
- runs-on: ubuntu-latest
- steps:
-   - name: Say Hello to everyone
-     run: echo "Hello Dosto"
-
-# Steps
-# Should be inside the job
-
-# Actions
-# Should be indise the steps
+jobs:
+  say-hello:
+   runs-on: ubuntu-latest
+   steps:
+     - name: say hello to everyone
+       run: echo "Hello Dosto"
