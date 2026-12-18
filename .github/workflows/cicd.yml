@@ -15,13 +15,13 @@ jobs:
    runs-on: ubuntu-latest
    steps:
      - name: Build using docker
-       run: "Building using Docker"
+       run: echo "Building using Docker"
        
   test:
    runs-on: ubuntu-latest
    steps:
      - name: Running test cases
-       run: "Testing the app"
+       run: echo "Testing the app"
        
   deploy:
    runs-on: ubuntu-latest
