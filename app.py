@@ -1,5 +1,5 @@
 # This code is from https://github.com/LondheShubham153/github-actions-ai-agent
-# flask App
+# Flask App
 from flask import Flask, render_template
 app = Flask(__name__)
 
